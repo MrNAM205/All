@@ -1,0 +1,14 @@
+# file: f13/config/capability_map.yaml
+
+capabilities:
+  shell.run:
+    enabled: true
+    description: "Execute shell commands on the local system."
+  fs.read_file:
+    enabled: true
+  fs.write_file:
+    enabled: true
+  http.request:
+    enabled: true
+  plugins.call:
+    enabled: true

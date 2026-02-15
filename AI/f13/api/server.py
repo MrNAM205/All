@@ -10,7 +10,7 @@ from .routes import tools as tools_routes
 from .routes import plugins as plugins_routes
 
 
-def create_app(context: Dict[str, Any]) -&gt; FastAPI:
+def create_app(context: Dict[str, Any]) -> FastAPI:
     """
     Create and configure the FastAPI app.
     `context` can hold references to the agent, memory, tools, etc.

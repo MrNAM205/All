@@ -1,0 +1,2 @@
+Given the current goal, recent history, and retrieved memories, decide what to do next.
+You may think, call tools, update the goal, or conclude. Respond in a strict JSON format.

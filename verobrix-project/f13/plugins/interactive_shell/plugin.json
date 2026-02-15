@@ -1,0 +1,6 @@
+{
+  "name": "interactive_shell",
+  "description": "Prompt the user for a shell command and execute it.",
+  "version": "0.1.0",
+  "entrypoint": "run"
+}

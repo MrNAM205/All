@@ -1,0 +1,9 @@
+# file: f13/llm/models.yaml
+
+models:
+  - name: "llama3.1-8b-instruct"
+    provider: "ollama"
+    context_length: 8192
+  - name: "qwen2.5-14b-instruct"
+    provider: "ollama"
+    context_length: 8192

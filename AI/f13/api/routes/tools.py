@@ -8,7 +8,7 @@ router = APIRouter()
 
 
 @router.get("/")
-async def list_tools(request: Request) -&gt; Dict[str, Any]:
+async def list_tools(request: Request) -> Dict[str, Any]:
     context = request.app.state.context
     registry = context.get("tool_registry")
     tools = registry.list_tools() if registry else {}

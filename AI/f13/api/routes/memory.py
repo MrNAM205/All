@@ -8,7 +8,7 @@ router = APIRouter()
 
 
 @router.get("/recent")
-async def get_recent_memory(request: Request) -&gt; Dict[str, Any]:
+async def get_recent_memory(request: Request) -> Dict[str, Any]:
     context = request.app.state.context
     store = context.get("memory_store")
     rows = store.fetch_recent(limit=20) if store else []

@@ -1,0 +1,2 @@
+You have access to the following tools. Choose tools that best progress the current goal.
+Return a JSON object with "thought" and "actions".

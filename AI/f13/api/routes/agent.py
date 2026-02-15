@@ -8,7 +8,7 @@ router = APIRouter()
 
 
 @router.get("/status")
-async def get_status(request: Request) -&gt; Dict[str, Any]:
+async def get_status(request: Request) -> Dict[str, Any]:
     """
     Return basic agent status.
     """
@@ -20,7 +20,7 @@ async def get_status(request: Request) -&gt; Dict[str, Any]:
 
 
 @router.post("/goal")
-async def set_goal(request: Request, payload: Dict[str, Any]) -&gt; Dict[str, Any]:
+async def set_goal(request: Request, payload: Dict[str, Any]) -> Dict[str, Any]:
     """
     Set a new goal for the agent.
     """
