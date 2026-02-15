@@ -1,0 +1,6 @@
+{
+  "name": "file_intel",
+  "description": "Basic file intelligence plugin (directory scanning placeholder).",
+  "version": "0.1.0",
+  "entrypoint": "scan_directory"
+}

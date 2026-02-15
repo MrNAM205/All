@@ -1,0 +1,6 @@
+{
+  "name": "hello_world",
+  "description": "A simple hello world plugin.",
+  "version": "0.1.0",
+  "entrypoint": "run"
+}

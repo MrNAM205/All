@@ -1,0 +1,114 @@
+📘 PRD #3 — F13 Autonomous Agent (Standalone Edition)
+A product-agnostic, platform-independent autonomous agent runtime
+This version is for a standalone product — not tied to Verobrix or the AI Cockpit.
+It can be embedded into apps, run as a daemon, or serve as a local AGI runtime.
+
+1. Purpose
+Create a modular, embeddable autonomous agent engine that can run on any system, with:
+
+a persistent loop
+
+planning engine
+
+memory layers
+
+tool execution
+
+governance
+
+event bus
+
+plugin system
+
+This is your “Jarvis AGI but sovereign.”
+
+2. Core Responsibilities
+Observe environment (via plugins)
+
+Plan tasks
+
+Execute tools
+
+Maintain memory
+
+Govern actions
+
+Log everything
+
+Provide API for embedding
+
+3. Architecture
+Core Modules
+Agent Loop
+
+Planner
+
+Memory Engine
+
+Tool Executor
+
+Governance Engine
+
+Event Bus
+
+Plugin Loader
+
+API Server (REST/WebSocket)
+
+Plugin Types
+File system watcher
+
+Shell executor
+
+Browser automation
+
+LLM interface
+
+Vector DB
+
+Custom workflows
+
+4. API Requirements
+Expose:
+
+/agent/start
+
+/agent/stop
+
+/agent/status
+
+/agent/goal
+
+/agent/memory
+
+/agent/tasks
+
+/agent/actions
+
+/agent/plugins
+
+5. UI (Optional)
+A minimal web dashboard:
+
+Agent status
+
+Memory timeline
+
+Task graph
+
+Plugin list
+
+Logs
+
+6. Success Criteria
+Runs on any OS
+
+No dependency on Verobrix or Cockpit
+
+Plugin-based extensibility
+
+Stable loop
+
+Safe governance
+
+Clear API

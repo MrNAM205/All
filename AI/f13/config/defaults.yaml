@@ -1,0 +1,10 @@
+# file: f13/config/defaults.yaml
+
+llm:
+  max_tokens: 2048
+  temperature: 0.5
+
+agent:
+  tick_interval_seconds: 2.0
+  max_consecutive_actions: 5
+  autonomous_mode: false

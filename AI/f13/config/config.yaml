@@ -1,0 +1,30 @@
+# file: f13/config/config.yaml
+
+llm:
+  model_name: "llama3.1-8b-instruct"
+  provider: "ollama"
+  max_tokens: 4096
+  temperature: 0.4
+
+embeddings:
+  model_name: "bge-small"
+  provider: "local"
+
+agent:
+  tick_interval_seconds: 1.0
+  max_consecutive_actions: 10
+  autonomous_mode: true
+
+tools:
+  allow_shell: true
+  allow_fs_write: true
+  allow_http: true
+  require_confirmation_for_dangerous_tools: false
+
+memory:
+  db_path: "data/memory.db"
+  top_k_retrieval: 8
+
+logging:
+  level: "INFO"
+  log_dir: "logs"
